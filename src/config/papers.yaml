@@ -1,0 +1,8 @@
+papers:
+  - id: "1802.07127"   # Actions Speak Louder Than Goals (VAEP)
+  - id: "2310.10553"   # TacticAI
+  - id: "2105.13778"   # Explainability of expected values
+  - id: "2106.01786"   # Valuing defensive actions
+  - id: "2512.00203"   # Beyond Expected Goals
+  - id: "2512.17266"   # EventGPT
+  - id: "2510.00480"   # Multi-agent RL tactical analysis
